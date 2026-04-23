@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" fill="none">
+  
+  <g transform="translate(6 10)">
+    <rect x="1.5" y="1.5" width="57" height="57" rx="4" fill="#fff" stroke="#1E4A8C" stroke-width="2.5"></rect>
+    <rect x="7" y="7" width="22" height="30" fill="#E6EEF7" stroke="#1E4A8C" stroke-width="1.5"></rect>
+    <rect x="31" y="7" width="22" height="30" fill="#E6EEF7" stroke="#1E4A8C" stroke-width="1.5"></rect>
+    
+    <path d="M6 54 L6 44 L10 44 L10 38 L14 38 L14 46 L18 46 L18 41 L22 41 L22 36 L26 36 L26 47 L30 47 L30 33 L34 33 L34 42 L38 42 L38 48 L42 48 L42 40 L46 40 L46 46 L50 46 L50 38 L54 38 L54 54 Z" fill="#1E4A8C"></path>
+    
+    <path d="M38 5 L52 19" stroke="#C9A961" stroke-width="2.5" stroke-linecap="round"></path>
+    <circle cx="54" cy="21" r="3.5" fill="#C9A961"></circle>
+  </g>
+  
+  <text x="80" y="34" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="22" fill="#1E4A8C" letter-spacing="1.5">WINDOW</text>
+  <text x="80" y="56" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="18" fill="#C9A961" letter-spacing="2.4">REPAIR UAE</text>
+  <text x="80" y="70" font-family="serif" font-style="italic" font-size="9" fill="#1E4A8C" opacity="0.7">إصلاح النوافذ</text>
+</svg>
